@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
+<defs>
+<linearGradient id="v" x2="0%" y2="100%"><stop stop-color="#f8aaff"/><stop offset=".45" stop-color="#c365ff"/><stop offset="1" stop-color="#6421ec"/></linearGradient>
+<linearGradient id="c" x2="0%" y2="100%"><stop stop-color="white"/><stop offset="1" stop-color="#dfbbff"/></linearGradient>
+</defs>
+<path d="M119 215C98 200 9 143 9 79C9 14 85 -1 119 43C158 -1 229 15 229 79C229 135 155 193 119 215Z" fill="url(#v)" stroke="#391371" stroke-width="10" stroke-linejoin="round"/>
+<path d="M31 81 Q31 41 70 36" fill="none" stroke="#ffe0ff" stroke-width="10" stroke-linecap="round"/>
+<path d="M119 99L244 161L195 174L226 226L195 244L164 191L130 228Z" fill="url(#c)" stroke="#30105e" stroke-width="12" stroke-linejoin="round"/>
+</svg>
